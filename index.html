@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7b9d0">
+<title>For Aastha ♡ | A New Year Surprise</title>
+<style>
+:root{--pink:#f6a9c4;--rose:#d85b87;--deep:#55243e;--cream:#fff8fb;--lilac:#eadcf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--deep);background:linear-gradient(145deg,#fff7fb,#ffe3ed 48%,#f5e9ff);overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:94vh;display:grid;place-items:center;text-align:center;padding:48px 20px;position:relative;isolation:isolate;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(3px);z-index:-1;opacity:.45}
+.hero:before{background:#ffb8d0;top:-90px;left:-80px}.hero:after{background:#d9c2f4;right:-90px;bottom:-80px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:700 .72rem Arial,sans-serif;color:#a84e75}
+h1{font-size:clamp(3rem,11vw,6.8rem);line-height:.95;margin:18px 0;color:#a83f6c}
+.subtitle{font-size:clamp(1.1rem,3.7vw,1.45rem);max-width:600px;line-height:1.6;margin:18px auto}
+.flower{font-size:2.2rem;letter-spacing:.3em}
+.pill,.btn{border:0;border-radius:999px;padding:14px 22px;background:#c64f7e;color:white;box-shadow:0 8px 22px #b84c762b;cursor:pointer;transition:.2s}
+.pill:hover,.btn:hover{transform:translateY(-2px);background:#a83f6c}
+section{max-width:900px;margin:0 auto;padding:64px 20px}
+.section-title{text-align:center;font-size:clamp(2rem,7vw,3rem);color:#a83f6c;margin:0 0 12px}
+.lead{text-align:center;line-height:1.7;max-width:650px;margin:0 auto 28px}
+.paper{background:#fffdfd;border:1px solid #f6c6d8;border-radius:24px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 45px #9e45651a;line-height:1.85}
+.letter{white-space:pre-line;font-size:1.08rem}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.reason{background:#ffffffc9;border:1px solid #f5c7d8;border-radius:18px;padding:20px;min-height:100px;line-height:1.5}
+.reason b{display:block;color:#b34572;margin-bottom:6px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.photo{min-height:160px;aspect-ratio:4/3;border-radius:18px;background:linear-gradient(135deg,#ffd3e2,#e8d9f8);display:grid;place-items:center;text-align:center;padding:12px;overflow:hidden;position:relative;color:#914363}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{z-index:1;background:#fff9;padding:8px 12px;border-radius:12px}
+.photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}
+.musicbar{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.note{font: .9rem Arial,sans-serif;color:#86556b}
+.final{background:linear-gradient(135deg,#c95783,#9b5b9f);color:white;border-radius:28px;text-align:center;padding:38px 24px;box-shadow:0 20px 45px #99416b30}
+.final h2{font-size:clamp(2rem,7vw,3.4rem);margin:0 0 14px}
+.final p{line-height:1.7;font-size:1.1rem}
+footer{text-align:center;padding:35px 15px 55px;color:#98627a}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:5;animation:floatUp 7s linear forwards;opacity:.8}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+#fireworks{position:fixed;inset:0;pointer-events:none;z-index:8}
+@media(max-width:520px){.gallery{grid-template-columns:1fr 1fr}.photo{min-height:130px}.paper{border-radius:18px}}
+</style>
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<header class="hero">
+  <div>
+    <div class="flower">🌷 ✨ 🌸</div>
+    <div class="eyebrow">A little New Year surprise</div>
+    <h1>Happy New Year,<br>Aastha ♡</h1>
+    <p class="subtitle">To my favourite person — may this new year bring you as much happiness as you bring into my world.</p>
+    <p style="font-size:1.1rem">With love, <b>Aryan</b></p>
+    <button class="pill" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your surprise 💌</button>
+  </div>
+</header>
+
+<section id="letter">
+  <h2 class="section-title">A letter for you</h2>
+  <p class="lead">A few words from my heart, just for you.</p>
+  <div class="paper letter">Dear Aastha,
+
+As this new year begins, I just want you to know how special you are to me. From the little conversations to the memories we keep making, you make ordinary days feel brighter.
+
+I hope this year gives you countless reasons to smile, courage for every dream, and peaceful moments whenever life gets busy. I may not have the perfect words every time, but I will always wish the very best for you.
+
+Here's to more laughter, silly moments, sweet memories and beautiful beginnings.
+
+Happy New Year in advance! ❤️
+
+Yours,
+Aryan 🌷</div>
+</section>
+
+<section>
+  <h2 class="section-title">10 things that make you special</h2>
+  <p class="lead">A little list to remind you that you matter.</p>
+  <div class="reasons">
+    <div class="reason"><b>01 · Your smile</b>It can make a regular day feel brighter.</div>
+    <div class="reason"><b>02 · Your kindness</b>The little ways you care mean a lot.</div>
+    <div class="reason"><b>03 · Your laugh</b>One of my favourite sounds.</div>
+    <div class="reason"><b>04 · Your heart</b>You make warmth feel effortless.</div>
+    <div class="reason"><b>05 · Your strength</b>You keep going, even on hard days.</div>
+    <div class="reason"><b>06 · Your dreams</b>I hope you get to chase every one.</div>
+    <div class="reason"><b>07 · Your little quirks</b>They make you wonderfully you.</div>
+    <div class="reason"><b>08 · Our memories</b>I'm grateful for every one we share.</div>
+    <div class="reason"><b>09 · Your presence</b>Even simple moments feel special.</div>
+    <div class="reason"><b>10 · Simply you</b>There is no one else quite like you.</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Our little memories 📸</h2>
+  <p class="lead">Tap a frame to add a photo from your phone. Your pictures stay in this page on your device; add them again before sharing the website.</p>
+  <div class="gallery">
+    <label class="photo"><span>📷 Add your favourite photo</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+    <label class="photo"><span>🌸 Add another memory</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+    <label class="photo"><span>💗 One more lovely moment</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+    <label class="photo"><span>✨ A memory to keep</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">A little music 🎶</h2>
+  <p class="lead">Add a song file you have permission to use, then tap play. Browsers need a tap before audio can start.</p>
+  <div class="paper musicbar">
+    <input id="songFile" type="file" accept="audio/*" aria-label="Choose an audio file">
+    <button class="btn" onclick="toggleMusic()">Play / Pause ♫</button>
+    <span class="note" id="musicStatus">No song selected yet</span>
+    <audio id="music" loop></audio>
+  </div>
+</section>
+
+<section>
+  <div class="final">
+    <div style="font-size:2.4rem">💗 🌸 💗</div>
+    <h2>One last thing, Aastha…</h2>
+    <p id="finalText">No matter what the new year brings, I hope it brings you joy, confidence, good health and everything your heart is wishing for. Thank you for being a beautiful part of my story.</p>
+    <button class="pill" style="background:white;color:#a83f6c" onclick="revealFinal()">Tap for your final surprise ✨</button>
+    <p id="extra" hidden style="font-size:1.35rem"><b>You are my favourite hello to this new year. Happy New Year in advance! ❤️ — Aryan</b></p>
+  </div>
+</section>
+<footer>Made with love by Aryan, for Aastha ♡<br><small>May your year bloom beautifully 🌷</small></footer>
+
+<script>
+const canvas=document.getElementById('fireworks'),ctx=canvas.getContext('2d');
+let W,H,particles=[];
+function resize(){W=canvas.width=innerWidth;H=canvas.height=innerHeight}
+addEventListener('resize',resize);resize();
+function burst(x=Math.random()*W,y=Math.random()*H*.55){
+ const colors=['#ff6fa5','#ffd166','#ffffff','#c9a2ff','#ff9fbd'];
+ for(let i=0;i<48;i++){let a=Math.PI*2*i/48,s=1.2+Math.random()*3.3;particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:65,color:colors[Math.floor(Math.random()*colors.length)]})}
+}
+function draw(){ctx.clearRect(0,0,W,H);particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.99;p.life--;ctx.globalAlpha=p.life/65;ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;requestAnimationFrame(draw)}
+draw();setInterval(()=>burst(),1800);
+function hearts(){const h=document.createElement('div');h.className='heart';h.textContent=['♡','💗','🌸','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';document.body.append(h);setTimeout(()=>h.remove(),7200)}
+setInterval(hearts,850);
+function addPhoto(input){if(!input.files||!input.files[0])return;const url=URL.createObjectURL(input.files[0]);const box=input.parentElement;let img=box.querySelector('img');if(!img){img=document.createElement('img');box.append(img)}img.src=url;box.querySelector('span').textContent='♡ Our memory'}
+document.getElementById('songFile').addEventListener('change',e=>{const f=e.target.files[0];if(f){const a=document.getElementById('music');a.src=URL.createObjectURL(f);document.getElementById('musicStatus').textContent=f.name+' ready'}})
+function toggleMusic(){const a=document.getElementById('music');if(!a.src){document.getElementById('musicStatus').textContent='Choose a song file first';return}if(a.paused){a.play().then(()=>document.getElementById('musicStatus').textContent='Playing ♫').catch(()=>document.getElementById('musicStatus').textContent='Tap play again to allow audio')}else{a.pause();document.getElementById('musicStatus').textContent='Paused'}}
+function revealFinal(){document.getElementById('extra').hidden=false;burst(W/2,H/2);for(let i=0;i<4;i++)setTimeout(()=>burst(Math.random()*W,Math.random()*H*.6),i*250)}
+</script>
+</body>
+</html>
